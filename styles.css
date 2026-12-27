@@ -417,7 +417,7 @@ img, svg { display: block; max-width: 100%; }
 /* Publications: full-width text cards; op-eds sit in a compact list. */
 .pubs { display: grid; gap: 22px; }
 .pubs--after { margin-top: 28px; }
-.subhead { font-family: var(--font-mono); font-size: 0.95rem; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; margin: 0 0 18px; }
+.subhead { font-family: var(--font-mono); font-size: 0.95rem; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; margin-top: 0; margin-bottom: 18px; }
 .pubs + .subhead { margin-top: 48px; }
 .card--pub { padding: 22px 24px; box-shadow: 6px 6px 0 var(--pink); }
 .card--pub:hover { box-shadow: 10px 10px 0 var(--pink); }
