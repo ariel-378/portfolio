@@ -34,7 +34,7 @@ Every section ships with placeholder copy and dashed placeholder image boxes.
 
 | File | Purpose |
 |---|---|
-| `index.html` | The page: hero, experience, projects, courses, publications, leadership, volunteer, fun facts, contact |
+| `index.html` | The page: hero, research, projects, engineering notes, SPARKS, writing, leadership, courses, volunteer, fun facts, contact |
 | `styles.css` | All styles; design tokens in `:root`; mobile layout at the bottom |
 | `script.js` | Scroll-reveal, terminal typing, the portrait that looks toward the cursor, click sparks |
 | `peek.js` | One of Ariel’s dogs (Luna, Kona, Tillie) pops up from behind a random on-screen card every few seconds; timings and coat colours are constants at the top |

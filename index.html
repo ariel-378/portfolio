@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
 <noscript><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" /></noscript>
-<link rel="stylesheet" href="styles.css?v=3" />
+<link rel="stylesheet" href="styles.css?v=4" />
 <link rel="preload" as="image" href="images/ariel-normal.webp" fetchpriority="high" />
 <noscript><style>.splash { display: none; }</style></noscript>
 <!-- Decide now, before the first paint, whether the intro plays; splash.js
@@ -74,7 +74,7 @@
         <p class="deck">Explore my portfolio (I built this too)!</p>
         <p class="hero__about">Currently, I am researching potential characteristics of the Proximal-Inflammatory (previously <i>Squamoid</i>) subtype of Lung Adenocarcinoma using public datasets. When I'm not researching, I work to expand access to literature through my online book club and to journalism through my free school newspaper software.</p>
         <div class="hero__cta">
-          <a href="#projects" class="btn btn--primary">See my work</a>
+          <a href="#research" class="btn btn--primary">See my work</a>
           <a href="#contact" class="btn btn--ghost">Say hello</a>
         </div>
         <ul class="hero__pills" aria-label="Quick facts">
@@ -82,6 +82,9 @@
           <li class="pill pill--cyan">🎓 Maret '27</li>
           <li class="pill pill--pink">⚡ Intended major: Electrical Engineering</li>
         </ul>
+        <nav class="hero__nav" aria-label="Sections">
+          <a href="#research">Research</a><a href="#projects">Projects</a><a href="#writing">Writing</a><a href="#sparks">SPARKS</a><a href="#farm">Farm</a><a href="#leadership">About</a>
+        </nav>
       </div>
 
       <div class="hero__visual">
@@ -106,14 +109,14 @@
     </div>
   </section>
 
-  <!-- ═══════════ EXPERIENCE ═══════════ -->
   <!-- Squiggle divider: hides the seam where the hero's blobs are clipped. -->
   <div class="squiggle" aria-hidden="true"></div>
 
-  <section class="section" id="experience" aria-labelledby="experience-heading">
+  <!-- ═══════════ RESEARCH ═══════════ -->
+  <section class="section" id="research" aria-labelledby="research-heading">
     <header class="section__head" data-reveal>
-      <p class="eyebrow">// 01 — experience</p>
-      <h2 id="experience-heading">Where I've <span class="grad">Contributed</span></h2>
+      <p class="eyebrow">// 01 — research</p>
+      <h2 id="research-heading">What I'm <span class="grad">Researching</span></h2>
     </header>
 
     <ol class="timeline" data-reveal>
@@ -129,36 +132,6 @@
             <li>The lab's only high-school researcher.</li>
           </ul>
           <ul class="chips" aria-label="Skills used"><li>R</li><li>Genomics</li><li>Statistics</li></ul>
-        </div>
-      </li>
-
-      <li class="timeline__item" data-reveal>
-        <img class="timeline__logo pic pic--logo ph--square" src="images/maret-frog.jpg" alt="Maret School frog logo" width="512" height="512" loading="lazy">
-        <div class="timeline__body card">
-          <div class="card__meta"><span class="mono">Apr 2026 — present · staff writer since Sep 2023 · Op-Ed Editor 2025</span><span class="pill pill--lime">Current</span></div>
-          <h3>Online Editor-in-Chief</h3>
-          <p class="card__org">The Woodley Leaves, Maret School · Washington, D.C.</p>
-          <ul class="bullets">
-            <li>Ran for the position on a promise to rebuild the paper's website, then designed and built it over summer 2026 (details and the AI-assistance record are in the repository README): First Edition, an open-source site with an in-browser editor dashboard that runs behind any school's login.</li>
-            <li>Approved by Maret; a standalone deployment of The Woodley Leaves on First Edition is planned. The public site at first-edition.dev is a demonstration with invented content.</li>
-            <li>Wrote and edited 30 op-eds as a writer and Op-Ed Editor; nine are collected below.</li>
-          </ul>
-          <ul class="chips" aria-label="Skills used"><li>Web dev</li><li>Git</li><li>Editing</li></ul>
-        </div>
-      </li>
-
-      <li class="timeline__item" data-reveal>
-        <img class="timeline__logo pic pic--logo ph--square" src="images/sparks-logo.webp" alt="SPARKS Book Club logo" width="300" height="300" loading="lazy">
-        <div class="timeline__body card">
-          <div class="card__meta"><span class="mono">2020 — present</span><span class="pill pill--lime">Current</span></div>
-          <h3>Co-Founder &amp; Student Leader</h3>
-          <p class="card__org">SPARKS Book Club Inc. · Montgomery County, MD</p>
-          <ul class="bullets">
-            <li>Started a free, youth-led virtual book club during the 2020 pandemic, with my older sister, for 3rd–5th grade girls in Montgomery County, MD public schools; now a registered, all-volunteer 501(c)(3). Wrote the IRS application that earned the status.</li>
-            <li>$12K raised, 7 volunteers, 15 students a year, 75 students served.</li>
-            <li>Design the curriculum and run monthly sessions pairing a novel with a STEM or art project (Scratch coding, bionic-limb design, herb gardens); built sparkslearning.org.</li>
-          </ul>
-          <ul class="chips" aria-label="Skills used"><li>Curriculum</li><li>Nonprofit</li><li>Teaching</li></ul>
         </div>
       </li>
     </ol>
@@ -189,17 +162,16 @@
       </article>
 
       <article class="card card--project" data-reveal>
-        <img class="pic ph--16x9" loading="lazy" src="images/center-spread.webp" width="1200" height="642" alt="The Center Spread: The Woodley Leaves games section online">
+        <img class="pic ph--16x9 pic--botball" src="images/botball.webp" alt="Ariel adjusting the team's robot at the Botball competition" width="900" height="1333" loading="lazy">
         <div class="card__content">
-          <div class="card__meta"><span class="mono">2026</span></div>
-          <h3>Woodley Leaves Center Spread</h3>
-          <p>A website that brings my school newspaper's games section online so readers can play them on any device.</p>
+          <div class="card__meta"><span class="mono">2025</span></div>
+          <h3>Maret Botball robots</h3>
+          <p>Built an autonomous robot for the national Botball competition.</p>
           <details class="more">
             <summary><span class="more__open">Learn more</span><span class="more__close">Show less</span></summary>
-            <p>Built for The Woodley Leaves at Maret so the puzzles that used to live only on the printed center spread are now digital.</p>
+            <p>Coded in C; our team won Best Rookie Team in 2026.</p>
           </details>
-          <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-          <div class="card__links"><a href="https://woodleyleavescenterspread.com" class="link-arrow">Live site</a></div>
+          <ul class="chips"><li>C</li><li>Circuitry</li></ul>
         </div>
       </article>
 
@@ -219,76 +191,77 @@
       </article>
 
       <article class="card card--project" data-reveal>
-        <img class="pic ph--16x9 pic--botball" src="images/botball.webp" alt="Ariel adjusting the team's robot at the Botball competition" width="900" height="1333" loading="lazy">
+        <img class="pic ph--16x9" loading="lazy" src="images/center-spread.webp" width="1200" height="642" alt="The Center Spread: The Woodley Leaves games section online">
         <div class="card__content">
-          <div class="card__meta"><span class="mono">2025</span></div>
-          <h3>Maret Botball robots</h3>
-          <p>Built an autonomous robot for the national Botball competition.</p>
+          <div class="card__meta"><span class="mono">2026</span></div>
+          <h3>Woodley Leaves Center Spread</h3>
+          <p>A website that brings my school newspaper's games section online so readers can play them on any device.</p>
           <details class="more">
             <summary><span class="more__open">Learn more</span><span class="more__close">Show less</span></summary>
-            <p>Coded in C; our team won Best Rookie Team in 2026.</p>
+            <p>Built for The Woodley Leaves at Maret so the puzzles that used to live only on the printed center spread are now digital.</p>
           </details>
-          <ul class="chips"><li>C</li><li>Circuitry</li></ul>
+          <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <div class="card__links"><a href="https://woodleyleavescenterspread.com" class="link-arrow">Live site</a></div>
         </div>
       </article>
     </div>
   </section>
 
-  <!-- ═══════════ COURSES / CERTIFICATES ═══════════ -->
-  <section class="section" id="courses" aria-labelledby="courses-heading">
+  <!-- ═══════════ ENGINEERING NOTES ═══════════ -->
+  <section class="section" id="notes" aria-labelledby="notes-heading">
     <header class="section__head" data-reveal>
-      <p class="eyebrow">// 03 — courses &amp; certificates</p>
-      <h2 id="courses-heading"><span class="grad">Courses I Loved&nbsp;</span></h2>
+      <p class="eyebrow">// 03 — engineering notes</p>
+      <h2 id="notes-heading">Engineering <span class="grad">Notes</span></h2>
+      <p class="section__deck">Short write-ups of decisions I had to make while building.</p>
     </header>
 
-    <div class="grid grid--3">
-      <article class="card card--cert" data-reveal>
-        <span class="badge cert__badge">HarvardX</span>
-        <div>
-          <div class="card__meta"><span class="pill pill--cyan">Course</span><span class="pill pill--lime">In progress</span></div>
-          <h3>Statistical Inference and Modeling for High-Throughput Experiments (PH525.3x)</h3>
-          <p class="card__org">HarvardX on edX · 2026</p>
-          <p>Statistics and modeling for genomics data.</p>
+    <ul class="pubs">
+      <li class="card card--pub" data-reveal>
+        <div class="card__content">
+          <div class="card__meta"><span class="pill pill--cyan">Technical note</span><span class="mono">October 2026</span></div>
+          <h3>Why First Edition has no build step</h3>
+          <p class="card__org">Pollard, A.L. · arielpollard.com</p>
+          <p>What a zero-dependency newspaper platform cost, what it bought, and how 1,151 tests and a Lighthouse gate stand in for a framework.</p>
+          <a class="link-arrow" href="notes/why-no-build-step.html">Read the note</a>
         </div>
-      </article>
-      <article class="card card--cert" data-reveal>
-        <span class="badge cert__badge">HarvardX</span>
-        <div>
-          <span class="pill pill--cyan">Course</span>
-          <h3>Data Science: R Basics (PH125.1x)</h3>
-          <p class="card__org">HarvardX · 2025</p>
-          <p>R programming fundamentals for data analysis.</p>
-        </div>
-      </article>
-      <article class="card card--cert" data-reveal>
-        <span class="badge cert__badge">HarvardX</span>
-        <div>
-          <span class="pill pill--cyan">Course</span>
-          <h3>CS50: Introduction to Computer Science</h3>
-          <p class="card__org">HarvardX · 2024</p>
-          <p>Harvard's intro to computer science and programming.</p>
-        </div>
-      </article>
-      <article class="card card--cert" data-reveal>
-        <span class="badge cert__badge">Brown Pre-College</span>
-        <div>
-          <span class="pill pill--cyan">Course</span>
-          <h3>Introduction to Arduino</h3>
-          <p class="card__org">Brown University Pre-College · 2024</p>
-          <p>Programming Arduino microcontrollers and circuits.</p>
-        </div>
-      </article>
-    </div>
+      </li>
+    </ul>
   </section>
 
-  <!-- ═══════════ PUBLICATIONS ═══════════ -->
-  <section class="section section--tint" id="publications" aria-labelledby="publications-heading">
+  <!-- ═══════════ SPARKS ═══════════ -->
+  <section class="section section--tint" id="sparks" aria-labelledby="sparks-heading">
     <header class="section__head" data-reveal>
-      <p class="eyebrow">// 04 — publications</p>
-      <h2 id="publications-heading">Ideas and&nbsp;<span class="grad">Publications</span></h2>
+      <p class="eyebrow">// 04 — sparks</p>
+      <h2 id="sparks-heading">SPARKS <span class="grad">Book Club</span></h2>
+    </header>
+
+    <ol class="timeline" data-reveal>
+      <li class="timeline__item" data-reveal>
+        <img class="timeline__logo pic pic--logo ph--square" src="images/sparks-logo.webp" alt="SPARKS Book Club logo" width="300" height="300" loading="lazy">
+        <div class="timeline__body card">
+          <div class="card__meta"><span class="mono">2020 — present</span><span class="pill pill--lime">Current</span></div>
+          <h3>Co-Founder &amp; Student Leader</h3>
+          <p class="card__org">SPARKS Book Club Inc. · Montgomery County, MD</p>
+          <ul class="bullets">
+            <li>Started a free, youth-led virtual book club during the 2020 pandemic, with my older sister, for 3rd–5th grade girls in Montgomery County, MD public schools; now a registered, all-volunteer 501(c)(3). Wrote the IRS application that earned the status.</li>
+            <li>$12K raised, 7 volunteers, 15 students a year, 75 students served.</li>
+            <li>Design the curriculum and run monthly sessions pairing a novel with a STEM or art project (Scratch coding, bionic-limb design, herb gardens); built sparkslearning.org.</li>
+          </ul>
+          <ul class="chips" aria-label="Skills used"><li>Curriculum</li><li>Nonprofit</li><li>Teaching</li></ul>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ═══════════ WRITING ═══════════ -->
+  <section class="section section--tint" id="writing" aria-labelledby="writing-heading">
+    <header class="section__head" data-reveal>
+      <p class="eyebrow">// 06 — writing</p>
+      <h2 id="writing-heading">Ideas and&nbsp;<span class="grad">Writing</span></h2>
       <p class="section__deck"><a class="orcid" href="https://orcid.org/0009-0002-5287-7579">ORCID 0009-0002-5287-7579</a></p>
     </header>
 
+    <h3 class="subhead" data-reveal>Research and technical writing</h3>
     <ul class="pubs">
       <li class="card card--pub" data-reveal>
         <div class="card__content">
@@ -301,11 +274,40 @@
       </li>
       <li class="card card--pub" data-reveal>
         <div class="card__content">
+          <div class="card__meta"><span class="pill pill--cyan">Technical note</span><span class="mono">October 2026</span></div>
+          <h3>Why First Edition has no build step</h3>
+          <p class="card__org">Pollard, A.L. · arielpollard.com</p>
+          <p>What a zero-dependency newspaper platform cost, what it bought, and how 1,151 tests and a Lighthouse gate stand in for a framework.</p>
+          <a class="link-arrow" href="notes/why-no-build-step.html">Read the note</a>
+        </div>
+      </li>
+      <li class="card card--pub" data-reveal>
+        <div class="card__content">
           <div class="card__meta"><span class="pill pill--cyan">Research</span><span class="mono">2026–27 (in progress)</span></div>
           <h3>Lung adenocarcinoma, proximal-inflammatory subtype: does a chromosome 7 gain drive its marker gene?</h3>
           <p class="card__org">Pollard A.L., Wilkerson M.D. · Analysis in progress; manuscript planned, 2026–27</p>
         </div>
       </li>
+    </ul>
+
+    <h3 class="subhead" data-reveal>Journalism</h3>
+    <ol class="timeline" data-reveal>
+      <li class="timeline__item" data-reveal>
+        <img class="timeline__logo pic pic--logo ph--square" src="images/maret-frog.jpg" alt="Maret School frog logo" width="512" height="512" loading="lazy">
+        <div class="timeline__body card">
+          <div class="card__meta"><span class="mono">Apr 2026 — present · staff writer since Sep 2023 · Op-Ed Editor 2025</span><span class="pill pill--lime">Current</span></div>
+          <h3>Online Editor-in-Chief</h3>
+          <p class="card__org">The Woodley Leaves, Maret School · Washington, D.C.</p>
+          <ul class="bullets">
+            <li>Ran for the position on a promise to rebuild the paper's website, then designed and built it over summer 2026 (details and the AI-assistance record are in the repository README): First Edition, an open-source site with an in-browser editor dashboard that runs behind any school's login.</li>
+            <li>Approved by Maret; a standalone deployment of The Woodley Leaves on First Edition is planned. The public site at first-edition.dev is a demonstration with invented content.</li>
+            <li>Wrote and edited 30 op-eds as a writer and Op-Ed Editor; nine are collected below.</li>
+          </ul>
+          <ul class="chips" aria-label="Skills used"><li>Web dev</li><li>Git</li><li>Editing</li></ul>
+        </div>
+      </li>
+    </ol>
+    <ul class="pubs pubs--after">
       <li class="card card--pub" data-reveal>
         <div class="card__content">
           <div class="card__meta"><span class="pill pill--pink">Op-Ed</span><span class="mono">2024 — 2026</span></div>
@@ -331,7 +333,7 @@
   <!-- ═══════════ LEADERSHIP ═══════════ -->
   <section class="section" id="leadership" aria-labelledby="leadership-heading">
     <header class="section__head" data-reveal>
-      <p class="eyebrow">// 05 — leadership</p>
+      <p class="eyebrow">// 07 — leadership</p>
       <h2 id="leadership-heading">Clubs and&nbsp;<span class="grad">Leadership</span></h2>
     </header>
 
@@ -387,10 +389,57 @@
     </div>
   </section>
 
-  <!-- ═══════════ VOLUNTEER ═══════════ -->
-  <section class="section section--tint" id="volunteer" aria-labelledby="volunteer-heading">
+  <!-- ═══════════ COURSES / CERTIFICATES ═══════════ -->
+  <section class="section section--tint" id="courses" aria-labelledby="courses-heading">
     <header class="section__head" data-reveal>
-      <p class="eyebrow">// 06 — volunteer</p>
+      <p class="eyebrow">// 08 — courses &amp; certificates</p>
+      <h2 id="courses-heading"><span class="grad">Courses I Loved&nbsp;</span></h2>
+    </header>
+
+    <div class="grid grid--3">
+      <article class="card card--cert" data-reveal>
+        <span class="badge cert__badge">HarvardX</span>
+        <div>
+          <div class="card__meta"><span class="pill pill--cyan">Course</span><span class="pill pill--lime">In progress</span></div>
+          <h3>Statistical Inference and Modeling for High-Throughput Experiments (PH525.3x)</h3>
+          <p class="card__org">HarvardX on edX · 2026</p>
+          <p>Statistics and modeling for genomics data.</p>
+        </div>
+      </article>
+      <article class="card card--cert" data-reveal>
+        <span class="badge cert__badge">HarvardX</span>
+        <div>
+          <span class="pill pill--cyan">Course</span>
+          <h3>Data Science: R Basics (PH125.1x)</h3>
+          <p class="card__org">HarvardX · 2025</p>
+          <p>R programming fundamentals for data analysis.</p>
+        </div>
+      </article>
+      <article class="card card--cert" data-reveal>
+        <span class="badge cert__badge">HarvardX</span>
+        <div>
+          <span class="pill pill--cyan">Course</span>
+          <h3>CS50: Introduction to Computer Science</h3>
+          <p class="card__org">HarvardX · 2024</p>
+          <p>Harvard's intro to computer science and programming.</p>
+        </div>
+      </article>
+      <article class="card card--cert" data-reveal>
+        <span class="badge cert__badge">Brown Pre-College</span>
+        <div>
+          <span class="pill pill--cyan">Course</span>
+          <h3>Introduction to Arduino</h3>
+          <p class="card__org">Brown University Pre-College · 2024</p>
+          <p>Programming Arduino microcontrollers and circuits.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═══════════ VOLUNTEER ═══════════ -->
+  <section class="section" id="volunteer" aria-labelledby="volunteer-heading">
+    <header class="section__head" data-reveal>
+      <p class="eyebrow">// 09 — volunteer</p>
       <h2 id="volunteer-heading">Giving <span class="grad">Back</span></h2>
     </header>
 
@@ -404,7 +453,7 @@
           <p>Lead a student team facilitating interfaith dialogues at local schools, sharing my story to put a teenage face to Judaism.</p>
         </div>
       </article>
-      <article class="card card--volunteer" data-reveal>
+      <article class="card card--volunteer" id="farm" data-reveal>
         <img class="pic ph--square" loading="lazy" src="images/farm.webp" width="800" height="745" alt="Ariel on the family farm">
         <div class="card__content">
           <div class="card__meta"><span class="mono">2017 — present</span><span class="pill pill--lime">Ongoing</span></div>
@@ -417,9 +466,9 @@
   </section>
 
   <!-- ═══════════ FUN FACTS ═══════════ -->
-  <section class="section" id="fun" aria-labelledby="fun-heading">
+  <section class="section section--tint" id="fun" aria-labelledby="fun-heading">
     <header class="section__head" data-reveal>
-      <p class="eyebrow">// 07 — fun facts</p>
+      <p class="eyebrow">// 10 — fun facts</p>
       <h2 id="fun-heading">Free Time and&nbsp;<span class="grad">Hobbies</span></h2>
     </header>
 
