@@ -351,6 +351,7 @@ img, svg { display: block; max-width: 100%; }
 .bullets li::marker { color: var(--pink); }
 
 .grid { display: grid; gap: 22px; }
+.grid--1 { grid-template-columns: minmax(0, 560px); }
 .grid--2 { grid-template-columns: repeat(2, 1fr); }
 .grid--3 { grid-template-columns: repeat(3, 1fr); }
 
@@ -448,6 +449,7 @@ a.pub-list__title:hover, a.pub-list__title:focus-visible { color: var(--violet);
 .card--volunteer:hover { box-shadow: 10px 10px 0 var(--lime); }
 .card--volunteer .card__content { padding: 0; }
 .card--volunteer .ph { border-radius: 18px; }
+.luna__emoji { display: grid; place-items: center; width: 88px; height: 88px; border-radius: 18px; background: var(--lime-lt); font-size: 2.6rem; }
 
 /* Fun facts: chunky colored bubbles. */
 /* Three to a row; a short last row sits centered instead of hugging the left. */
