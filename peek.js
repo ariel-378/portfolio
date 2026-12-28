@@ -54,6 +54,63 @@
   ];
   let dogCount = 0;
 
+  /* The dogs fun fact: hover it (or tap it) and all three dogs pop up along
+     its top edge and bark. Set up before the reduced-motion check so the dogs
+     still appear, just without the movement. */
+  const BARKS = ["Woof!", "Arf!", "Ruff!"];
+  const BARK_AFTER_TAP_MS = 2600;
+  const BARK_AFTER_LEAVE_MS = 500;
+
+  function setUpBarkingPack(fact) {
+    const pack = document.createElement("div");
+    pack.className = "pack";
+    pack.setAttribute("aria-hidden", "true");
+    pack.innerHTML = DOGS.map(
+      (dog, i) => `<span class="pack__dog">${dogMarkup(dog)}<span class="pack__bark">${BARKS[i % BARKS.length]}</span></span>`
+    ).join("");
+    fact.appendChild(pack);
+
+    let isHovering = false;
+    let hideTimer = null;
+    const show = () => {
+      clearTimeout(hideTimer);
+      fact.classList.add("fact--barking");
+    };
+    const hideAfter = (ms) => {
+      clearTimeout(hideTimer);
+      hideTimer = setTimeout(() => fact.classList.remove("fact--barking"), ms);
+    };
+    fact.addEventListener("pointerenter", (event) => {
+      if (event.pointerType !== "mouse") return;
+      isHovering = true;
+      show();
+    });
+    fact.addEventListener("pointerleave", () => {
+      if (!isHovering) return;
+      isHovering = false;
+      hideAfter(BARK_AFTER_LEAVE_MS);
+    });
+    fact.addEventListener("click", () => {
+      show();
+      if (!isHovering) hideAfter(BARK_AFTER_TAP_MS);
+    });
+
+    /* Keyboard: the fact is a tab stop; the dogs are up while it has focus,
+       and Enter or Space calls them back after they have ducked. */
+    fact.tabIndex = 0;
+    fact.addEventListener("focus", show);
+    fact.addEventListener("blur", () => {
+      if (!isHovering) hideAfter(BARK_AFTER_LEAVE_MS);
+    });
+    fact.addEventListener("keydown", (event) => {
+      if (event.key !== "Enter" && event.key !== " ") return;
+      event.preventDefault();
+      show();
+    });
+  }
+
+  document.querySelectorAll("[data-dogs]").forEach(setUpBarkingPack);
+
   if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
   const randomBetween = (min, max) => min + Math.random() * (max - min);

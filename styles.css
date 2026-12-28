@@ -674,3 +674,51 @@ body.has-splash .hero__copy > *, body.has-splash .terminal { animation-play-stat
 @keyframes peek-up { from { translate: 0 100%; } to { translate: 0 4%; } }
 @keyframes peek-down { from { translate: 0 4%; } to { translate: 0 100%; } }
 @keyframes peek-wobble { from { rotate: -5deg; } to { rotate: 5deg; } }
+
+/* ── Barking pack (peek.js) ─────────────────────────────────────────────── */
+/* Hover or tap the dogs fun fact and all three dogs pop up along its top edge
+   and bark. Each dog is clipped at the card's edge only, so its speech bubble
+   can show above it. */
+.fact[data-dogs] { position: relative; cursor: pointer; }
+.pack {
+  position: absolute; left: 12px; right: 12px; bottom: 100%;
+  display: flex; justify-content: space-evenly; align-items: flex-end;
+  pointer-events: none;
+}
+.pack__dog { position: relative; flex: 0 1 112px; min-width: 0; clip-path: inset(-70px -40px 0 -40px); }
+.pack .peek__dog {
+  width: 100%; height: auto; pointer-events: none;
+  transition: translate 420ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.pack__dog:nth-child(2) .peek__dog { transition-delay: 90ms; }
+.pack__dog:nth-child(3) .peek__dog { transition-delay: 180ms; }
+.fact--barking .pack .peek__dog { translate: 0 4%; animation: pack-jolt 1100ms ease-in-out 500ms infinite; }
+.pack__bark {
+  position: absolute; left: 50%; bottom: calc(100% + 4px); translate: -50% 0;
+  padding: 3px 9px; border: 2px solid var(--ink); border-radius: 999px;
+  background: #fff; color: var(--ink);
+  font-family: var(--font-mono, monospace); font-size: 0.78rem; font-weight: 700; white-space: nowrap;
+  opacity: 0;
+}
+.fact--barking .pack__bark { opacity: 1; animation: pack-bark 1100ms ease-out 500ms infinite backwards; }
+.fact--barking .pack__dog:nth-child(2) .pack__bark,
+.fact--barking .pack__dog:nth-child(2) .peek__dog { animation-delay: 850ms; }
+.fact--barking .pack__dog:nth-child(3) .pack__bark,
+.fact--barking .pack__dog:nth-child(3) .peek__dog { animation-delay: 1200ms; }
+@keyframes pack-bark {
+  0%   { opacity: 0; scale: 0.5; }
+  12%  { opacity: 1; scale: 1.15; }
+  25%  { scale: 1; }
+  55%  { opacity: 1; }
+  70%, 100% { opacity: 0; scale: 1; }
+}
+@keyframes pack-jolt {
+  0%, 30%, 100% { rotate: 0deg; scale: 1; }
+  10% { rotate: -5deg; scale: 1.08; }
+  20% { rotate: 3deg; scale: 1; }
+}
+/* On a phone the facts stack, so the dogs pop up inside the card, beside the
+   emoji, instead of over the fact above. */
+@media (max-width: 640px) {
+  .pack { left: 126px; right: 14px; bottom: auto; top: 116px; translate: 0 -100%; }
+}
