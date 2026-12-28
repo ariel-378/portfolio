@@ -11,7 +11,7 @@
   const MAX_LINES = 60;
   const MAX_INPUT = 200;
   const MAX_HISTORY = 50;
-  const SECTIONS = ["research", "projects", "notes", "sparks", "farm", "writing", "leadership", "courses", "volunteer", "fun", "contact"];
+  const SECTIONS = ["experience", "projects", "courses", "publications", "leadership", "volunteer", "fun", "contact"];
   const INTERESTS = '[ "STEM Learning", "Robotics", "Bioinformatics" ]';
   const SAFE_MATH = /^[\d\s+\-*/%().]+$/;
   const PRINT_CALL = /^print\s*\((.*)\)\s*;?$/s;
